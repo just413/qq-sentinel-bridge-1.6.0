@@ -1,0 +1,9 @@
+- insert:
+    - id: qq-sentinel-bridge
+      name: '@local/qq-sentinel-bridge'
+      config:
+        sessionId: '请先在侧栏选择「连接 QQ 的对话」'
+        conversation: '我的手机'
+        wakeWord: 'sys'
+        pollIntervalMs: 500
+        autoStart: false

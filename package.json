@@ -1,0 +1,41 @@
+{
+  "name": "@local/qq-sentinel-bridge",
+  "version": "1.6.0",
+  "private": true,
+  "description": "Portable QQ sentinel wake bridge for DSH: custom wake word, selectable QQ chat and DSH conversation, OCR-first prompts, wake-word-change reminder, two-call reply SOP, start/stop and dedupe.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/*.js",
+    "sentinel",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-slots"]
+    }
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QQ sentinel wake bridge",
+    "description": "Adds a QQ sentinel status/start-stop control and settings to the DSH sidebar: choose the receiving DSH conversation, set a custom wake word (default sys; Chinese such as 大肥鱼 is supported), and pick the QQ receive chat by opening it in QQ and clicking Read current. A wake happens only when the open QQ chat matches and the bottom-most incoming left bubble starts with the wake word; outgoing replies, wrong chats, duplicate bubbles and repaints are ignored. Wake prompts include the latest bubble OCR text so the model can act directly when clear, and only view the screenshot when OCR is blurry, garbled or missing details. Supports light/dark QQ themes, deletes OCR scratch images, keeps at most two pending screenshots, and tells the agent to omit the automatic-reply prefix. Autostart is off by default; no extra port is opened and QQ is never modified."
+  }
+}
